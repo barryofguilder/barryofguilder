@@ -54,6 +54,13 @@ services:
         source: /headband/*
         destination: https://headband-mqcf.onrender.com/*
 
+      - type: rewrite
+        source: /cruise-countdown
+        destination: https://cruise-countdown.onrender.com/
+      - type: rewrite
+        source: /cruise-countdown/*
+        destination: https://cruise-countdown.onrender.com/*
+
       # Keep last. Copied from the dashboard as-is. "/" is this site's own
       # index.html, and Render skips rules for paths that exist, so this
       # probably never applies.
